@@ -19,7 +19,7 @@ chiffrerButton.onclick = () => {
 
 dechiffrerButton.onclick = () => {
     const texte = messageRecu.value;
-    
+
     messageDechiffrer.innerHTML = "";
 
     for (let rotation = 0; rotation < 26; rotation++) {
